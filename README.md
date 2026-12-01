@@ -8,7 +8,7 @@ Installation and deployment guide for running [StarVLA](https://github.com/starV
 
 - [Official StarVLA repository](https://github.com/starVLA/starVLA)
 - [Full installation guide](https://rao-sanaullah.github.io/starVLA_setup/)
-- [Project results](https://yourname.github.io/starvla-results)
+- [Project results](https://rao-sanaullah.github.io/starVLA_results/)
 - [Paper](#)
 
 ## Requirements
